@@ -1,0 +1,17 @@
+names:
+- door
+- pole
+- pothole
+- speed_breaker
+- stair
+- zebra_crossing
+nc: 6
+roboflow:
+  license: CC BY 4.0
+  project: assistive-hazard-detection-2
+  url: https://universe.roboflow.com/shreyas-workspace-rm8cv/assistive-hazard-detection-2/dataset/1
+  version: 1
+  workspace: shreyas-workspace-rm8cv
+test: ../test/images
+train: ../train/images
+val: ../valid/images
